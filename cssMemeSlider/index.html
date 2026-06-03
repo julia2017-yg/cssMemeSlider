@@ -3,7 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
     <title>cssMemeSlider</title>
   </head>
-  <body></body>
+  <body>
+    <input type="radio" name="slider" id="slide-1" checked />
+    <input type="radio" name="slider" id="slide-2" />
+    <input type="radio" name="slider" id="slide-3" />
+    <input type="radio" name="slider" id="slide-4" />
+    <div class="slider">
+      <div class="slide slide-1">
+        <img src="./assets/meme-1.jpeg" alt="Meme 1" />
+      </div>
+      <div class="slide slide-2">
+        <img src="./assets/meme-2.webp" alt="Meme 2" />
+      </div>
+      <div class="slide slide-3">
+        <img src="./assets/meme-3.jpg" alt="Meme 3" />
+      </div>
+      <div class="slide slide-4">
+        <img src="./assets/meme-4.jpg" alt="Meme 4" />
+      </div>
+      <div class="captions">
+        <p class="caption-1">When the client says: "Just one small change."</p>
+        <p class="caption-2">This will take 5 minutes.</p>
+        <p class="caption-3">3:17 AM</p>
+        <p class="caption-4">Don't touch it. It's working.</p>
+      </div>
+      <div class="controls">
+        <label for="slide-1"></label>
+        <label for="slide-2"></label>
+        <label for="slide-3"></label>
+        <label for="slide-4"></label>
+      </div>
+    </div>
+  </body>
 </html>
